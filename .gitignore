@@ -6,4 +6,7 @@ __pycache__/
 .env
 test-report.json
 ci-test-report.json
-pytest-results.json
+pytest-results.jsonvenv/
+secret-file
+agent.jar
+venv/
